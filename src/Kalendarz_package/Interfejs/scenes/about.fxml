@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.DialogPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<DialogPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="468.0" prefWidth="713.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Kalendarz_package.Interfejs.controllerBase">
+    <header>
+      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="93.0" prefWidth="713.0">
+         <children>
+            <Label alignment="CENTER" layoutX="117.0" layoutY="14.0" prefHeight="28.0" prefWidth="480.0" text="O Programie">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="117.0" layoutY="49.0" prefHeight="28.0" prefWidth="480.0" text="Kalendarz/Organizer">
+               <font>
+                  <Font size="19.0" />
+               </font>
+            </Label>
+            <Separator layoutY="70.0" prefHeight="14.0" prefWidth="713.0" />
+         </children></AnchorPane>
+    </header>
+    <content>
+      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="200.0" prefWidth="713.0">
+         <children>
+            <Label layoutX="14.0" layoutY="288.0" prefHeight="30.0" prefWidth="91.0" text="Autorzy:">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="318.0" prefHeight="28.0" prefWidth="198.0" text="Kacper Jóźwiak">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="340.0" prefHeight="28.0" prefWidth="206.0" text="Dariusz Skonieczny">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="259.0" prefHeight="30.0" prefWidth="91.0" text="Grupa 02">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER_RIGHT" layoutX="571.0" layoutY="340.0" prefHeight="28.0" prefWidth="128.0" text="Wersja 1.0">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </Label>
+            <TextArea editable="false" focusTraversable="false" layoutX="95.0" layoutY="22.0" mouseTransparent="true" pickOnBounds="false" prefHeight="200.0" prefWidth="522.0" style="-fx-border-insets: 0; -fx-background-color: transparent; -fx-border-color: transparent;" text="&#10;Aplikacja kalendarza/organizera to narzędzie cyfrowe zaprojektowane do zarządzania&#10;czasem i zadaniami. Aplikacja oferuje funkcje takie jak wyświetlanie, tworzenie,&#10;edycje, usuwanie wydarzeń oraz kontaktów, ustawianie powiadomień o &#10;nadchodzących wydarzeniach, a także możliwość podziału wydarzeń na kategorie. &#10;Aplikacja wyświetla kalendarz na którym wyświetlane są zapisane przez użytkownika&#10;wydarzenia. Aplikacja jest zaprojektowana, aby pomóc użytkownikom w efektywnym&#10;planowaniu ich czasu i zarządzaniu wydarzeniami." />
+         </children></AnchorPane>
+    </content>
+</DialogPane>

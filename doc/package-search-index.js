@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"Kalendarz","l":"Kalendarz_package.Dane"},{"m":"Kalendarz","l":"Kalendarz_package.Interfejs"},{"m":"Kalendarz","l":"Kalendarz_package.Logika"}];updateSearchResults();

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="430.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Kalendarz_package.Interfejs.wydarzenieController">
+   <children>
+      <VBox fx:id="mainVBox" layoutX="12.0" layoutY="81.0" prefHeight="335.0" prefWidth="576.0" style="-fx-background-color: #DFDFDF;">
+         <children>
+            <TableView fx:id="wydarzenieTable" editable="true" prefHeight="363.0" prefWidth="576.0">
+              <columns>
+                  <TableColumn fx:id="nameColumn" prefWidth="75.0" text="Nazwa" />
+                <TableColumn fx:id="addressColumn" editable="false" prefWidth="75.0" text="Miejsce" />
+                  <TableColumn fx:id="timeColumn" editable="false" prefWidth="98.0" text="Godzina" />
+                <TableColumn fx:id="dateColumn" editable="false" prefWidth="88.0" text="Data" />
+                  <TableColumn fx:id="kontaktColumn" editable="false" prefWidth="144.0" sortable="false" text="Kontakty" />
+                  <TableColumn fx:id="editColumn" editable="false" prefWidth="85.0" sortable="false" text="Edytuj" />
+              </columns>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+            </TableView>
+         </children>
+      </VBox>
+      <Label layoutX="14.0" layoutY="14.0" text="Wydarzenia">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="backButton" layoutX="532.0" layoutY="19.0" mnemonicParsing="false" onAction="#powrot" text="Powrót" />
+      <Button fx:id="dodajWydarzenie" layoutX="405.0" layoutY="19.0" mnemonicParsing="false" text="Nowe Wydarzenie" />
+      <Label layoutX="170.0" layoutY="49.0" text="Sortuj według kategorii">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ChoiceBox fx:id="kategoriaFiltr" layoutX="14.0" layoutY="49.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>

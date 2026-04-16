@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Kalendarz_package.Interfejs.editWydarzenieController">
+   <children>
+      <Label fx:id="labelTytul" layoutX="14.0" layoutY="14.0" text="Edycja Wydarzenia">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="buttonZapisz" layoutX="473.0" layoutY="19.0" mnemonicParsing="false" onAction="#update" text="Zapisz" />
+      <Button fx:id="buttonUsun" layoutX="354.0" layoutY="19.0" mnemonicParsing="false" onAction="#usunWydarzenie" text="Usuń Wydarzenie" />
+      <Button fx:id="backButton" layoutX="532.0" layoutY="19.0" mnemonicParsing="false" onAction="#powrot" text="Powrót" />
+      <VBox fx:id="mainVBox" layoutX="10.0" layoutY="70.0" prefHeight="320.0" prefWidth="580.0">
+         <children>
+            <HBox fx:id="HBox_1" prefHeight="64.0" prefWidth="580.0" style="-fx-background-color: #DFDFDF;">
+               <children>
+                  <Label fx:id="labelData" alignment="CENTER_RIGHT" prefHeight="80.0" prefWidth="100.0" text="Data: ">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <DatePicker fx:id="datePicker" prefHeight="25.0" prefWidth="151.0">
+                     <HBox.margin>
+                        <Insets top="14.5" />
+                     </HBox.margin>
+                  </DatePicker>
+               </children>
+            </HBox>
+            <HBox fx:id="HBox_2" prefHeight="64.0" prefWidth="580.0" style="-fx-background-color: #EFEFEF;">
+               <children>
+                  <Label fx:id="labelMiejsce" alignment="CENTER_RIGHT" prefHeight="81.0" prefWidth="100.0" text="Miejsce: " textAlignment="RIGHT">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="poleMiejsce">
+                     <HBox.margin>
+                        <Insets top="14.5" />
+                     </HBox.margin>
+                  </TextField>
+               </children>
+            </HBox>
+            <HBox fx:id="HBox_3" prefHeight="64.0" prefWidth="580.0" style="-fx-background-color: #DFDFDF;">
+               <children>
+                  <Label fx:id="labelGodzina" alignment="CENTER_RIGHT" prefHeight="80.0" prefWidth="100.0" text="Godzina: " textAlignment="RIGHT">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="poleGodzina">
+                     <HBox.margin>
+                        <Insets top="15.0" />
+                     </HBox.margin>
+                  </TextField>
+               </children>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </HBox>
+            <HBox fx:id="HBox_4" prefHeight="64.0" prefWidth="580.0" style="-fx-background-color: #EFEFEF;">
+               <children>
+                  <Label fx:id="labelNazwa" alignment="CENTER_RIGHT" prefHeight="80.0" prefWidth="100.0" text="Nazwa: " textAlignment="RIGHT">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="poleNazwa">
+                     <HBox.margin>
+                        <Insets top="15.0" />
+                     </HBox.margin>
+                  </TextField>
+                  <VBox prefHeight="100.0" prefWidth="200.0">
+                     <HBox.margin>
+                        <Insets left="60.0" />
+                     </HBox.margin>
+                     <children>
+                        <Label alignment="CENTER" prefHeight="17.0" prefWidth="149.0" text="Zmień Kategorie" />
+                        <ChoiceBox fx:id="kategoriaBox" prefWidth="150.0" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox fx:id="HBox_5" prefHeight="64.0" prefWidth="580.0" style="-fx-background-color: #DFDFDF;">
+               <children>
+                  <Label fx:id="labelKontakty" alignment="CENTER_RIGHT" prefHeight="80.0" prefWidth="100.0" text="Kontakty: " textAlignment="RIGHT">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <ComboBox fx:id="comboBoxKontakt" prefHeight="55.0" prefWidth="152.0" />
+                  <Button fx:id="buttonDodajKontakt" mnemonicParsing="false" prefHeight="104.0" prefWidth="92.0" text="Dodaj Kontakt" />
+                  <Button fx:id="buttonUsunKontakt" mnemonicParsing="false" prefHeight="72.0" prefWidth="88.0" text="Usuń Kontakt" />
+               </children>
+            </HBox>
+            <HBox fx:id="HBox_6" prefHeight="56.0" prefWidth="580.0">
+               <children>
+                  <Label fx:id="labelPowiadomienie" alignment="CENTER_RIGHT" prefHeight="47.0" prefWidth="153.0" text="Powiadom mnie:">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <ChoiceBox fx:id="choiceBoxPowiadomienie" prefWidth="150.0">
+                     <HBox.margin>
+                        <Insets left="10.0" top="15.0" />
+                     </HBox.margin>
+                  </ChoiceBox>
+                  <Label fx:id="AlertsOff" alignment="CENTER" prefHeight="75.0" prefWidth="267.0" text="Powiadomienia są wyłączone!" textFill="RED" visible="false">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <ColorPicker fx:id="colorPicker" layoutX="220.0" layoutY="19.0" onAction="#changeColor">
+         <value>
+            <Color red="0.4000000059604645" green="0.4000000059604645" blue="0.4000000059604645" />
+         </value></ColorPicker>
+   </children>
+</AnchorPane>
